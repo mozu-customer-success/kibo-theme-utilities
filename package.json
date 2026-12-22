@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "deepmerge": "^3.2.0",
-    "flat": "^4.1.0",
+    "flat": "^4.1.1",
     "htm": "^2.1.1",
     "jss": "^9.8.7",
     "jss-preset-default": "^4.5.0",
